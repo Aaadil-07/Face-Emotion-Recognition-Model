@@ -1,0 +1,14 @@
+# virtual environments
+mp_env/
+.venv/
+venv/
+
+# datasets
+Data/
+
+# python cache
+__pycache__/
+*.pyc
+
+# system
+.env
